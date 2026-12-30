@@ -24,6 +24,9 @@ for a in *.jpg; do
       geom=x253
     fi
   fi
+
+  # NOTE: these days we just do everything at 600x
+  geom=600x
   
   cmd=(../../../util/soften \
     -geometry "$geom" \
